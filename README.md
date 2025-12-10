@@ -1,0 +1,1 @@
+The current project is the first project in the Foundations Course of the Odin Project. It consists of 3 recipes and it helped to go over basic HTML tags like images, unordered and ordered lists, headings and also the basic commands of Git.
